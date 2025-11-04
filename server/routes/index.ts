@@ -1,5 +1,5 @@
 import { eventHandler } from "h3"
-import { useStorage } from '#imports'
+// import { useStorage } from '#imports'
 
 // Learn more: https://nitro.build/guide/routing
 export default eventHandler((event) => {
